@@ -50,7 +50,7 @@ Currently, I'm improving my skills in frontend development and building personal
  For inquiries, please contact via Gmail.
  
 - GitHub: https://github.com/Alex-ferdew
-- Email: sashavoinskii06.10@gmail.com
+- Email: sasha.vo06.10@gmail.com
 - LinkedIn: -
 
 ---
